@@ -1,0 +1,42 @@
+[
+  {
+    "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+    "adsorbate": "epoxide",
+    "E_ads_ML_eV": -1.241
+  },
+  {
+    "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+    "adsorbate": "CO2",
+    "E_ads_ML_eV": -0.188
+  },
+  {
+    "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+    "adsorbate": "epoxide",
+    "E_ads_ML_eV": -2.031
+  },
+  {
+    "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+    "adsorbate": "CO2",
+    "E_ads_ML_eV": -0.493
+  },
+  {
+    "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+    "adsorbate": "epoxide",
+    "E_ads_ML_eV": -1.881
+  },
+  {
+    "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+    "adsorbate": "CO2",
+    "E_ads_ML_eV": -0.183
+  },
+  {
+    "group": "ideal_CoN4_site00_N4_Co",
+    "adsorbate": "epoxide",
+    "E_ads_ML_eV": -0.416
+  },
+  {
+    "group": "ideal_CoN4_site00_N4_Co",
+    "adsorbate": "CO2",
+    "E_ads_ML_eV": -0.058
+  }
+]

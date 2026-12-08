@@ -1,0 +1,62 @@
+[
+  {
+    "label": "hydrolysis-01",
+    "kind": "hydrolysis",
+    "linkage": "imine",
+    "E_f_eV": 0.057,
+    "E_f_per_bond_eV": 0.057,
+    "bonds_broken": 1,
+    "multiplicity": 12,
+    "reaction": "pristine + H2O -> defect",
+    "converged": true,
+    "steps": 50
+  },
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "imine",
+    "E_f_eV": 0.2322,
+    "E_f_per_bond_eV": 0.1161,
+    "bonds_broken": 2,
+    "multiplicity": 6,
+    "reaction": "pristine + 2 H2O -> defect + C6H8N2",
+    "converged": true,
+    "steps": 16
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "imine",
+    "E_f_eV": 0.705,
+    "E_f_per_bond_eV": 0.235,
+    "bonds_broken": 3,
+    "multiplicity": 4,
+    "reaction": "pristine + 3 H2O -> defect + C9H6O3",
+    "converged": true,
+    "steps": 13
+  },
+  {
+    "label": "stacking_fault-AB-01",
+    "kind": "stacking_fault",
+    "linkage": "imine",
+    "E_f_eV": 2.7231,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 4
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "imine",
+    "E_f_eV": 0.1258,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 2
+  }
+]

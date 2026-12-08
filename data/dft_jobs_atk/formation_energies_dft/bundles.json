@@ -1,0 +1,80 @@
+{
+  "boronate": {
+    "jobs": 8,
+    "defects": [
+      "hydrolysis-01",
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "stacking_fault-slip_ab-01"
+    ],
+    "ml_relaxed": [
+      "hydrolysis-01",
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "molecule/C6H6O4",
+      "molecule/C6H9B3O6",
+      "molecule/H2O",
+      "molecule/HCN",
+      "pristine",
+      "stacking_fault-slip_ab-01"
+    ]
+  },
+  "imine": {
+    "jobs": 8,
+    "defects": [
+      "hydrolysis-01",
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "stacking_fault-slip_ab-01"
+    ],
+    "ml_relaxed": [
+      "hydrolysis-01",
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "molecule/C6H8N2",
+      "molecule/C9H6O3",
+      "molecule/H2O",
+      "molecule/HCN",
+      "pristine",
+      "stacking_fault-slip_ab-01"
+    ]
+  },
+  "ketoenamine": {
+    "jobs": 8,
+    "defects": [
+      "hydrolysis-01",
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "stacking_fault-slip_ab-01"
+    ],
+    "ml_relaxed": [
+      "hydrolysis-01",
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "molecule/C6H8N2",
+      "molecule/C9H6O6",
+      "molecule/H2O",
+      "molecule/HCN",
+      "pristine",
+      "stacking_fault-slip_ab-01"
+    ]
+  },
+  "triazine": {
+    "jobs": 8,
+    "defects": [
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "stacking_fault-slip_ab-01"
+    ],
+    "ml_relaxed": [
+      "missing_linker-n-01",
+      "missing_node-e-01",
+      "molecule/C3H3N3",
+      "molecule/C8H4N2",
+      "molecule/H2O",
+      "molecule/HCN",
+      "pristine",
+      "stacking_fault-slip_ab-01"
+    ]
+  }
+}

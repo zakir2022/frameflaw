@@ -1,0 +1,50 @@
+[
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "triazine",
+    "E_f_eV": 1.0517,
+    "E_f_per_bond_eV": 0.5259,
+    "bonds_broken": 2,
+    "multiplicity": 6,
+    "reaction": "pristine + 2 HCN -> defect + C8H4N2",
+    "converged": true,
+    "steps": 3
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "triazine",
+    "E_f_eV": -0.2023,
+    "E_f_per_bond_eV": -0.0674,
+    "bonds_broken": 3,
+    "multiplicity": 4,
+    "reaction": "pristine + HCN + 2 H2 -> defect + C3H3N3",
+    "converged": true,
+    "steps": 17
+  },
+  {
+    "label": "stacking_fault-AB-01",
+    "kind": "stacking_fault",
+    "linkage": "triazine",
+    "E_f_eV": 0.9985,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 3
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "triazine",
+    "E_f_eV": -0.0729,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 1
+  }
+]

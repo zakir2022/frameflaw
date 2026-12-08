@@ -1,0 +1,57 @@
+[
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "triazine",
+    "multiplicity": 6,
+    "natoms": 76,
+    "formula": "C42H22N12",
+    "bonds_broken": 2,
+    "released": [
+      "C8H4N2"
+    ],
+    "added_atoms": 2,
+    "center": [
+      3.6446,
+      6.307,
+      -0.0186
+    ],
+    "reaction": "pristine + 2 HCN -> defect + C8H4N2"
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "triazine",
+    "multiplicity": 4,
+    "natoms": 82,
+    "formula": "C46H26N10",
+    "bonds_broken": 3,
+    "released": [
+      "C3H3N3"
+    ],
+    "added_atoms": 4,
+    "center": [
+      0.0117,
+      8.4054,
+      -0.0185
+    ],
+    "reaction": "pristine + HCN + 2 H2 -> defect + C3H3N3"
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "triazine",
+    "multiplicity": 2,
+    "natoms": 84,
+    "formula": "C48H24N12",
+    "bonds_broken": 0,
+    "released": [],
+    "added_atoms": 0,
+    "center": [
+      0.7037,
+      8.4053,
+      -0.0185
+    ],
+    "reaction": "pristine -> defect"
+  }
+]

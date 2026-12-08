@@ -1,0 +1,43 @@
+{
+  "created": "2026-12-04T03:18:06+00:00",
+  "tool": null,
+  "software": {
+    "reticore": "0.3.1",
+    "ase": "3.30.0",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "parameters": {
+    "code": "atk",
+    "name": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide_S3",
+    "writer_kwargs": {
+      "metal_index": 124,
+      "unpaired": 3,
+      "charge": 0,
+      "ldau": {
+        "Co": [
+          2,
+          3.32
+        ]
+      },
+      "incar": null,
+      "zval": null
+    },
+    "metadata": {
+      "role": "site",
+      "model": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide",
+      "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+      "state": "*epoxide",
+      "metal": "Co",
+      "charge": 0,
+      "unpaired": 3
+    }
+  },
+  "structure": {
+    "formula": "C62H30B12CoO27",
+    "natoms": 132,
+    "source": null,
+    "sha256": null
+  }
+}

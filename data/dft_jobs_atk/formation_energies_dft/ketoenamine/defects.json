@@ -1,0 +1,74 @@
+[
+  {
+    "label": "hydrolysis-01",
+    "kind": "hydrolysis",
+    "linkage": "ketoenamine",
+    "multiplicity": 12,
+    "natoms": 147,
+    "formula": "C72H50N12O13",
+    "bonds_broken": 1,
+    "released": [],
+    "added_atoms": 3,
+    "center": [
+      2.7207,
+      11.1512,
+      -0.0157
+    ],
+    "reaction": "pristine + H2O -> defect"
+  },
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "ketoenamine",
+    "multiplicity": 6,
+    "natoms": 134,
+    "formula": "C66H44N10O14",
+    "bonds_broken": 2,
+    "released": [
+      "C6H8N2"
+    ],
+    "added_atoms": 4,
+    "center": [
+      5.6179,
+      9.7032,
+      -0.0155
+    ],
+    "reaction": "pristine + 2 H2O -> defect + C6H8N2"
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "ketoenamine",
+    "multiplicity": 4,
+    "natoms": 132,
+    "formula": "C63H48N12O9",
+    "bonds_broken": 3,
+    "released": [
+      "C9H6O6"
+    ],
+    "added_atoms": 3,
+    "center": [
+      0.0178,
+      12.9371,
+      -0.016
+    ],
+    "reaction": "pristine + 3 H2O -> defect + C9H6O6"
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "ketoenamine",
+    "multiplicity": 2,
+    "natoms": 144,
+    "formula": "C72H48N12O12",
+    "bonds_broken": 0,
+    "released": [],
+    "added_atoms": 0,
+    "center": [
+      0.9512,
+      12.937,
+      -0.016
+    ],
+    "reaction": "pristine -> defect"
+  }
+]

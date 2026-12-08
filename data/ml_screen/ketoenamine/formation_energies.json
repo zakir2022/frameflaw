@@ -1,0 +1,62 @@
+[
+  {
+    "label": "hydrolysis-01",
+    "kind": "hydrolysis",
+    "linkage": "ketoenamine",
+    "E_f_eV": 1.049,
+    "E_f_per_bond_eV": 1.049,
+    "bonds_broken": 1,
+    "multiplicity": 12,
+    "reaction": "pristine + H2O -> defect",
+    "converged": true,
+    "steps": 108
+  },
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "ketoenamine",
+    "E_f_eV": 1.7453,
+    "E_f_per_bond_eV": 0.8727,
+    "bonds_broken": 2,
+    "multiplicity": 6,
+    "reaction": "pristine + 2 H2O -> defect + C6H8N2",
+    "converged": true,
+    "steps": 15
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "ketoenamine",
+    "E_f_eV": 1.9205,
+    "E_f_per_bond_eV": 0.6402,
+    "bonds_broken": 3,
+    "multiplicity": 4,
+    "reaction": "pristine + 3 H2O -> defect + C9H6O6",
+    "converged": true,
+    "steps": 15
+  },
+  {
+    "label": "stacking_fault-AB-01",
+    "kind": "stacking_fault",
+    "linkage": "ketoenamine",
+    "E_f_eV": 2.5346,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 5
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "ketoenamine",
+    "E_f_eV": -0.2159,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 4
+  }
+]

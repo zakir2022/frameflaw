@@ -1,0 +1,49 @@
+{
+  "created": "2026-12-03T11:52:59+00:00",
+  "tool": null,
+  "software": {
+    "reticore": "0.1.1",
+    "ase": "3.30.0",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+  "parameters": {
+    "code": "vasp",
+    "name": "defect_hydrolysis-01",
+    "writer_kwargs": {
+      "incar": {
+        "ISPIN": 1,
+        "NSW": 400,
+        "EDIFFG": -0.03,
+        "LCHARG": ".FALSE."
+      },
+      "input_data": {
+        "system": {
+          "nspin": 1
+        }
+      }
+    },
+    "metadata": {
+      "role": "defect",
+      "label": "hydrolysis-01",
+      "kind": "hydrolysis",
+      "linkage": "ketoenamine",
+      "multiplicity": 12,
+      "bonds_broken": 1,
+      "references": {
+        "H2O": 1
+      },
+      "released": [],
+      "reaction": "pristine + H2O -> defect",
+      "cof": "ketoenamine",
+      "start": "MACE-MP-0 medium + D3 relaxed"
+    }
+  },
+  "structure": {
+    "formula": "C72H50N12O13",
+    "natoms": 147,
+    "source": null,
+    "sha256": null
+  }
+}

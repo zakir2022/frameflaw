@@ -1,0 +1,143 @@
+{
+  "name": "frameflaw-triazine",
+  "scheduler": {
+    "kind": "slurm",
+    "header": [],
+    "setup": [],
+    "commands": {},
+    "max_parallel": null
+  },
+  "jobs": [
+    {
+      "name": "pristine",
+      "code": "vasp",
+      "directory": "pristine",
+      "metadata": {
+        "role": "pristine",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "defect_missing_linker-n-01",
+      "code": "vasp",
+      "directory": "defect_missing_linker-n-01",
+      "metadata": {
+        "role": "defect",
+        "label": "missing_linker-n-01",
+        "kind": "missing_linker",
+        "linkage": "triazine",
+        "multiplicity": 6,
+        "bonds_broken": 2,
+        "references": {
+          "HCN": 2
+        },
+        "released": [
+          "C8H4N2"
+        ],
+        "reaction": "pristine + 2 HCN -> defect + C8H4N2",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "defect_missing_node-e-01",
+      "code": "vasp",
+      "directory": "defect_missing_node-e-01",
+      "metadata": {
+        "role": "defect",
+        "label": "missing_node-e-01",
+        "kind": "missing_node",
+        "linkage": "triazine",
+        "multiplicity": 4,
+        "bonds_broken": 3,
+        "references": {
+          "HCN": 1,
+          "H2": 2
+        },
+        "released": [
+          "C3H3N3"
+        ],
+        "reaction": "pristine + HCN + 2 H2 -> defect + C3H3N3",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "defect_stacking_fault-slip_ab-01",
+      "code": "vasp",
+      "directory": "defect_stacking_fault-slip_ab-01",
+      "metadata": {
+        "role": "defect",
+        "label": "stacking_fault-slip_ab-01",
+        "kind": "stacking_fault",
+        "linkage": "triazine",
+        "multiplicity": 2,
+        "bonds_broken": 0,
+        "references": {},
+        "released": [],
+        "reaction": "pristine -> defect",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "mol_C8H4N2",
+      "code": "vasp",
+      "directory": "mol_C8H4N2",
+      "metadata": {
+        "role": "molecule",
+        "formula": "C8H4N2",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "mol_HCN",
+      "code": "vasp",
+      "directory": "mol_HCN",
+      "metadata": {
+        "role": "molecule",
+        "formula": "HCN",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "mol_C3H3N3",
+      "code": "vasp",
+      "directory": "mol_C3H3N3",
+      "metadata": {
+        "role": "molecule",
+        "formula": "C3H3N3",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "mol_H2",
+      "code": "vasp",
+      "directory": "mol_H2",
+      "metadata": {
+        "role": "molecule",
+        "formula": "H2",
+        "cof": "triazine",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    }
+  ],
+  "provenance": {
+    "created": "2026-12-03T11:52:59+00:00",
+    "tool": "reticore.jobs",
+    "software": {
+      "reticore": "0.1.1",
+      "ase": "3.30.0",
+      "numpy": "2.5.3",
+      "python": "3.13.18"
+    },
+    "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+    "parameters": {
+      "njobs": 8
+    }
+  }
+}

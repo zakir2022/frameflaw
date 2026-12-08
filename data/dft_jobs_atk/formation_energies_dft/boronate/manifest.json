@@ -1,0 +1,151 @@
+{
+  "name": "frameflaw-boronate",
+  "scheduler": {
+    "kind": "slurm",
+    "header": [],
+    "setup": [],
+    "commands": {},
+    "max_parallel": null
+  },
+  "jobs": [
+    {
+      "name": "pristine",
+      "code": "atk",
+      "directory": "pristine",
+      "metadata": {
+        "role": "pristine",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "defect_hydrolysis-01",
+      "code": "atk",
+      "directory": "defect_hydrolysis-01",
+      "metadata": {
+        "role": "defect",
+        "label": "hydrolysis-01",
+        "kind": "hydrolysis",
+        "linkage": "boronate",
+        "multiplicity": 12,
+        "bonds_broken": 2,
+        "references": {
+          "H2O": 2
+        },
+        "released": [],
+        "reaction": "pristine + 2 H2O -> defect",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "defect_missing_linker-n-01",
+      "code": "atk",
+      "directory": "defect_missing_linker-n-01",
+      "metadata": {
+        "role": "defect",
+        "label": "missing_linker-n-01",
+        "kind": "missing_linker",
+        "linkage": "boronate",
+        "multiplicity": 6,
+        "bonds_broken": 4,
+        "references": {
+          "H2O": 4
+        },
+        "released": [
+          "C6H6O4"
+        ],
+        "reaction": "pristine + 4 H2O -> defect + C6H6O4",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "defect_missing_node-e-01",
+      "code": "atk",
+      "directory": "defect_missing_node-e-01",
+      "metadata": {
+        "role": "defect",
+        "label": "missing_node-e-01",
+        "kind": "missing_node",
+        "linkage": "boronate",
+        "multiplicity": 4,
+        "bonds_broken": 6,
+        "references": {
+          "H2O": 6
+        },
+        "released": [
+          "C6H9B3O6"
+        ],
+        "reaction": "pristine + 6 H2O -> defect + C6H9B3O6",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "defect_stacking_fault-slip_ab-01",
+      "code": "atk",
+      "directory": "defect_stacking_fault-slip_ab-01",
+      "metadata": {
+        "role": "defect",
+        "label": "stacking_fault-slip_ab-01",
+        "kind": "stacking_fault",
+        "linkage": "boronate",
+        "multiplicity": 2,
+        "bonds_broken": 0,
+        "references": {},
+        "released": [],
+        "reaction": "pristine -> defect",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "mol_H2O",
+      "code": "atk",
+      "directory": "mol_H2O",
+      "metadata": {
+        "role": "molecule",
+        "formula": "H2O",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "mol_C6H6O4",
+      "code": "atk",
+      "directory": "mol_C6H6O4",
+      "metadata": {
+        "role": "molecule",
+        "formula": "C6H6O4",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    },
+    {
+      "name": "mol_C6H9B3O6",
+      "code": "atk",
+      "directory": "mol_C6H9B3O6",
+      "metadata": {
+        "role": "molecule",
+        "formula": "C6H9B3O6",
+        "cof": "boronate",
+        "start": "MACE-MP-0 medium + D3 relaxed"
+      }
+    }
+  ],
+  "provenance": {
+    "created": "2026-12-04T03:18:01+00:00",
+    "tool": "reticore.jobs",
+    "software": {
+      "reticore": "0.3.1",
+      "ase": "3.30.0",
+      "numpy": "2.5.3",
+      "python": "3.13.18"
+    },
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "parameters": {
+      "njobs": 8
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "label": "hydrolysis-01",
+    "kind": "hydrolysis",
+    "linkage": "boronate",
+    "E_f_eV": 2.0647,
+    "E_f_per_bond_eV": 1.0323,
+    "bonds_broken": 2,
+    "multiplicity": 12,
+    "reaction": "pristine + 2 H2O -> defect",
+    "converged": true,
+    "steps": 40
+  },
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "boronate",
+    "E_f_eV": -1.3728,
+    "E_f_per_bond_eV": -0.3432,
+    "bonds_broken": 4,
+    "multiplicity": 6,
+    "reaction": "pristine + 4 H2O -> defect + C6H6O4",
+    "converged": true,
+    "steps": 13
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "boronate",
+    "E_f_eV": -0.8853,
+    "E_f_per_bond_eV": -0.1476,
+    "bonds_broken": 6,
+    "multiplicity": 4,
+    "reaction": "pristine + 6 H2O -> defect + C6H9B3O6",
+    "converged": true,
+    "steps": 11
+  },
+  {
+    "label": "stacking_fault-AB-01",
+    "kind": "stacking_fault",
+    "linkage": "boronate",
+    "E_f_eV": 2.1853,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 9
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "boronate",
+    "E_f_eV": -0.25,
+    "E_f_per_bond_eV": null,
+    "bonds_broken": 0,
+    "multiplicity": 2,
+    "reaction": "pristine -> defect",
+    "converged": true,
+    "steps": 3
+  }
+]

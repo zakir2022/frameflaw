@@ -1,0 +1,47 @@
+{
+  "created": "2026-12-03T11:52:59+00:00",
+  "tool": null,
+  "software": {
+    "reticore": "0.1.1",
+    "ase": "3.30.0",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+  "parameters": {
+    "code": "vasp",
+    "name": "defect_stacking_fault-slip_ab-01",
+    "writer_kwargs": {
+      "incar": {
+        "ISPIN": 1,
+        "NSW": 400,
+        "EDIFFG": -0.03,
+        "LCHARG": ".FALSE."
+      },
+      "input_data": {
+        "system": {
+          "nspin": 1
+        }
+      }
+    },
+    "metadata": {
+      "role": "defect",
+      "label": "stacking_fault-slip_ab-01",
+      "kind": "stacking_fault",
+      "linkage": "triazine",
+      "multiplicity": 2,
+      "bonds_broken": 0,
+      "references": {},
+      "released": [],
+      "reaction": "pristine -> defect",
+      "cof": "triazine",
+      "start": "MACE-MP-0 medium + D3 relaxed"
+    }
+  },
+  "structure": {
+    "formula": "C48H24N12",
+    "natoms": 84,
+    "source": null,
+    "sha256": null
+  }
+}

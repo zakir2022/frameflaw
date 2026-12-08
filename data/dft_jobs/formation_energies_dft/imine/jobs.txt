@@ -1,0 +1,8 @@
+pristine	vasp
+defect_hydrolysis-01	vasp
+defect_missing_linker-n-01	vasp
+defect_missing_node-e-01	vasp
+defect_stacking_fault-slip_ab-01	vasp
+mol_H2O	vasp
+mol_C6H8N2	vasp
+mol_C9H6O3	vasp

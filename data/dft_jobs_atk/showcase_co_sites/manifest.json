@@ -1,0 +1,380 @@
+{
+  "name": "frameflaw-showcase",
+  "scheduler": {
+    "kind": "slurm",
+    "header": [],
+    "setup": [],
+    "commands": {},
+    "max_parallel": null
+  },
+  "jobs": [
+    {
+      "name": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean_S3",
+      "code": "atk",
+      "directory": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean_S3",
+      "metadata": {
+        "role": "site",
+        "model": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean",
+        "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 1,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean_S1",
+      "code": "atk",
+      "directory": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean_S1",
+      "metadata": {
+        "role": "site",
+        "model": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean",
+        "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 1,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_epoxide_S3",
+      "code": "atk",
+      "directory": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_epoxide_S3",
+      "metadata": {
+        "role": "site",
+        "model": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_epoxide",
+        "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 1,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_epoxide_S1",
+      "code": "atk",
+      "directory": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_epoxide_S1",
+      "metadata": {
+        "role": "site",
+        "model": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_epoxide",
+        "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 1,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_CO2_S3",
+      "code": "atk",
+      "directory": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_CO2_S3",
+      "metadata": {
+        "role": "site",
+        "model": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_CO2",
+        "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 1,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_CO2_S1",
+      "code": "atk",
+      "directory": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_CO2_S1",
+      "metadata": {
+        "role": "site",
+        "model": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_CO2",
+        "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 1,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "boronate_missing_node-e-01_pocket00_O2_Co_clean_S3",
+      "code": "atk",
+      "directory": "boronate_missing_node-e-01_pocket00_O2_Co_clean_S3",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_missing_node-e-01_pocket00_O2_Co_clean",
+        "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "boronate_missing_node-e-01_pocket00_O2_Co_clean_S1",
+      "code": "atk",
+      "directory": "boronate_missing_node-e-01_pocket00_O2_Co_clean_S1",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_missing_node-e-01_pocket00_O2_Co_clean",
+        "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "boronate_missing_node-e-01_pocket00_O2_Co_epoxide_S3",
+      "code": "atk",
+      "directory": "boronate_missing_node-e-01_pocket00_O2_Co_epoxide_S3",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_missing_node-e-01_pocket00_O2_Co_epoxide",
+        "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "boronate_missing_node-e-01_pocket00_O2_Co_epoxide_S1",
+      "code": "atk",
+      "directory": "boronate_missing_node-e-01_pocket00_O2_Co_epoxide_S1",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_missing_node-e-01_pocket00_O2_Co_epoxide",
+        "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "boronate_missing_node-e-01_pocket00_O2_Co_CO2_S3",
+      "code": "atk",
+      "directory": "boronate_missing_node-e-01_pocket00_O2_Co_CO2_S3",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_missing_node-e-01_pocket00_O2_Co_CO2",
+        "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "boronate_missing_node-e-01_pocket00_O2_Co_CO2_S1",
+      "code": "atk",
+      "directory": "boronate_missing_node-e-01_pocket00_O2_Co_CO2_S1",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_missing_node-e-01_pocket00_O2_Co_CO2",
+        "group": "boronate_missing_node-e-01_pocket00_O2_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "boronate_hydrolysis-01_pocket00_O2_Co_clean_S3",
+      "code": "atk",
+      "directory": "boronate_hydrolysis-01_pocket00_O2_Co_clean_S3",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_hydrolysis-01_pocket00_O2_Co_clean",
+        "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "boronate_hydrolysis-01_pocket00_O2_Co_clean_S1",
+      "code": "atk",
+      "directory": "boronate_hydrolysis-01_pocket00_O2_Co_clean_S1",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_hydrolysis-01_pocket00_O2_Co_clean",
+        "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide_S3",
+      "code": "atk",
+      "directory": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide_S3",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide",
+        "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide_S1",
+      "code": "atk",
+      "directory": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide_S1",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_hydrolysis-01_pocket00_O2_Co_epoxide",
+        "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "boronate_hydrolysis-01_pocket00_O2_Co_CO2_S3",
+      "code": "atk",
+      "directory": "boronate_hydrolysis-01_pocket00_O2_Co_CO2_S3",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_hydrolysis-01_pocket00_O2_Co_CO2",
+        "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "boronate_hydrolysis-01_pocket00_O2_Co_CO2_S1",
+      "code": "atk",
+      "directory": "boronate_hydrolysis-01_pocket00_O2_Co_CO2_S1",
+      "metadata": {
+        "role": "site",
+        "model": "boronate_hydrolysis-01_pocket00_O2_Co_CO2",
+        "group": "boronate_hydrolysis-01_pocket00_O2_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "ideal_CoN4_site00_N4_Co_clean_S3",
+      "code": "atk",
+      "directory": "ideal_CoN4_site00_N4_Co_clean_S3",
+      "metadata": {
+        "role": "site",
+        "model": "ideal_CoN4_site00_N4_Co_clean",
+        "group": "ideal_CoN4_site00_N4_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "ideal_CoN4_site00_N4_Co_clean_S1",
+      "code": "atk",
+      "directory": "ideal_CoN4_site00_N4_Co_clean_S1",
+      "metadata": {
+        "role": "site",
+        "model": "ideal_CoN4_site00_N4_Co_clean",
+        "group": "ideal_CoN4_site00_N4_Co",
+        "state": "*",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "ideal_CoN4_site00_N4_Co_epoxide_S3",
+      "code": "atk",
+      "directory": "ideal_CoN4_site00_N4_Co_epoxide_S3",
+      "metadata": {
+        "role": "site",
+        "model": "ideal_CoN4_site00_N4_Co_epoxide",
+        "group": "ideal_CoN4_site00_N4_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "ideal_CoN4_site00_N4_Co_epoxide_S1",
+      "code": "atk",
+      "directory": "ideal_CoN4_site00_N4_Co_epoxide_S1",
+      "metadata": {
+        "role": "site",
+        "model": "ideal_CoN4_site00_N4_Co_epoxide",
+        "group": "ideal_CoN4_site00_N4_Co",
+        "state": "*epoxide",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "ideal_CoN4_site00_N4_Co_CO2_S3",
+      "code": "atk",
+      "directory": "ideal_CoN4_site00_N4_Co_CO2_S3",
+      "metadata": {
+        "role": "site",
+        "model": "ideal_CoN4_site00_N4_Co_CO2",
+        "group": "ideal_CoN4_site00_N4_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 3
+      }
+    },
+    {
+      "name": "ideal_CoN4_site00_N4_Co_CO2_S1",
+      "code": "atk",
+      "directory": "ideal_CoN4_site00_N4_Co_CO2_S1",
+      "metadata": {
+        "role": "site",
+        "model": "ideal_CoN4_site00_N4_Co_CO2",
+        "group": "ideal_CoN4_site00_N4_Co",
+        "state": "*CO2",
+        "metal": "Co",
+        "charge": 0,
+        "unpaired": 1
+      }
+    },
+    {
+      "name": "gas_CO2",
+      "code": "atk",
+      "directory": "gas_CO2",
+      "metadata": {
+        "role": "gas",
+        "formula": "CO2"
+      }
+    },
+    {
+      "name": "gas_epoxide",
+      "code": "atk",
+      "directory": "gas_epoxide",
+      "metadata": {
+        "role": "gas",
+        "formula": "epoxide"
+      }
+    }
+  ],
+  "provenance": {
+    "created": "2026-12-04T03:18:06+00:00",
+    "tool": "reticore.jobs",
+    "software": {
+      "reticore": "0.3.1",
+      "ase": "3.30.0",
+      "numpy": "2.5.3",
+      "python": "3.13.18"
+    },
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "parameters": {
+      "njobs": 26
+    }
+  }
+}

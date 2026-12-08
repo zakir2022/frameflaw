@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "frameflaw"
+version = "0.1.0.dev0"
+description = "Chemically valid defects and edge sites in covalent organic frameworks, screened as catalytic sites"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Zakir Ullah", email = "azazay1@gmail.com" }]
+keywords = ["COF", "defects", "missing linker", "hydrolysis", "single-atom catalysis", "DFT", "ASE"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Topic :: Scientific/Engineering :: Physics",
+  "Intended Audience :: Science/Research",
+]
+dependencies = [
+  "ase>=3.23",
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "spglib>=2.1",
+]
+
+[project.optional-dependencies]
+dft = ["reticore[symmetry] @ git+https://github.com/zakir2022/reticore"]
+plot = ["matplotlib>=3.7"]
+mace = ["mace-torch", "torch-dftd"]
+docs = ["sphinx>=7", "myst-nb>=1.0", "furo", "sphinx-copybutton", "matplotlib>=3.7", "jupytext"]
+dev = ["pytest>=7", "ruff>=0.5", "matplotlib>=3.7"]
+
+[project.scripts]
+frameflaw = "frameflaw.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/zakir2022/frameflaw"
+Documentation = "https://frameflaw.readthedocs.io"
+Issues = "https://github.com/zakir2022/frameflaw/issues"
+Changelog = "https://github.com/zakir2022/frameflaw/blob/main/CHANGELOG.md"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/frameflaw"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

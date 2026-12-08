@@ -1,0 +1,82 @@
+[
+  {
+    "cof": "ketoenamine",
+    "defect": "missing_linker-n-01",
+    "pocket": 0,
+    "kind": "O2",
+    "center": [
+      4.458552007652575,
+      12.929372753209382,
+      6.979258203233036
+    ],
+    "donors": [
+      2,
+      130
+    ],
+    "normal": [
+      0.9617152462609329,
+      0.2740506968082385,
+      2.623342024163295e-05
+    ],
+    "acidic_h": [
+      131
+    ],
+    "origin": "missing_linker-n-01",
+    "multiplicity": 2,
+    "charge": 1
+  },
+  {
+    "cof": "boronate",
+    "defect": "missing_node-e-01",
+    "pocket": 0,
+    "kind": "O2",
+    "center": [
+      2.134272519898661,
+      11.08286778304453,
+      6.823682172473758
+    ],
+    "donors": [
+      12,
+      13
+    ],
+    "normal": [
+      -0.8660772899158138,
+      0.49991011930985696,
+      2.244290851599666e-05
+    ],
+    "acidic_h": [
+      108,
+      109
+    ],
+    "origin": "missing_node-e-01",
+    "multiplicity": 3,
+    "charge": 0
+  },
+  {
+    "cof": "boronate",
+    "defect": "hydrolysis-01",
+    "pocket": 0,
+    "kind": "O2",
+    "center": [
+      4.333080881080542,
+      13.192030409537516,
+      6.823659589044791
+    ],
+    "donors": [
+      16,
+      120
+    ],
+    "normal": [
+      0.3573513343406348,
+      0.9339700336944169,
+      2.4119589846172073e-06
+    ],
+    "acidic_h": [
+      121,
+      122
+    ],
+    "origin": "hydrolysis-01",
+    "multiplicity": 2,
+    "charge": 0
+  }
+]

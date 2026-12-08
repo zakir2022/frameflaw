@@ -1,0 +1,51 @@
+{
+  "created": "2026-12-03T11:52:59+00:00",
+  "tool": null,
+  "software": {
+    "reticore": "0.1.1",
+    "ase": "3.30.0",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+  "parameters": {
+    "code": "vasp",
+    "name": "defect_missing_linker-n-01",
+    "writer_kwargs": {
+      "incar": {
+        "ISPIN": 1,
+        "NSW": 400,
+        "EDIFFG": -0.03,
+        "LCHARG": ".FALSE."
+      },
+      "input_data": {
+        "system": {
+          "nspin": 1
+        }
+      }
+    },
+    "metadata": {
+      "role": "defect",
+      "label": "missing_linker-n-01",
+      "kind": "missing_linker",
+      "linkage": "ketoenamine",
+      "multiplicity": 6,
+      "bonds_broken": 2,
+      "references": {
+        "H2O": 2
+      },
+      "released": [
+        "C6H8N2"
+      ],
+      "reaction": "pristine + 2 H2O -> defect + C6H8N2",
+      "cof": "ketoenamine",
+      "start": "MACE-MP-0 medium + D3 relaxed"
+    }
+  },
+  "structure": {
+    "formula": "C66H44N10O14",
+    "natoms": 134,
+    "source": null,
+    "sha256": null
+  }
+}

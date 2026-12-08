@@ -1,0 +1,58 @@
+{
+  "created": "2026-12-04T03:18:06+00:00",
+  "tool": null,
+  "software": {
+    "reticore": "0.3.1",
+    "ase": "3.30.0",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "parameters": {
+    "code": "atk",
+    "name": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean_S1",
+    "writer_kwargs": {
+      "metal_index": 133,
+      "unpaired": 1,
+      "charge": 1,
+      "ldau": {
+        "Co": [
+          2,
+          3.32
+        ]
+      },
+      "incar": null,
+      "zval": {
+        "H": 1,
+        "B": 3,
+        "C": 4,
+        "N": 5,
+        "O": 6,
+        "F": 7,
+        "S": 6,
+        "Cl": 7,
+        "Mn": 7,
+        "Fe": 8,
+        "Co": 9,
+        "Ni": 10,
+        "Cu": 11,
+        "Zn": 12
+      }
+    },
+    "metadata": {
+      "role": "site",
+      "model": "ketoenamine_missing_linker-n-01_pocket00_O2_Co_clean",
+      "group": "ketoenamine_missing_linker-n-01_pocket00_O2_Co",
+      "state": "*",
+      "metal": "Co",
+      "charge": 1,
+      "unpaired": 1
+    }
+  },
+  "structure": {
+    "formula": "C66H43CoN10O14",
+    "natoms": 134,
+    "source": null,
+    "sha256": null
+  }
+}

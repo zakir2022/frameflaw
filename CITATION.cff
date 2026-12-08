@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use FrameFlaw in your research, please cite it as below."
+type: software
+title: "FrameFlaw: chemically valid defects and edge sites in covalent organic frameworks"
+abstract: >-
+  FrameFlaw generates hydrolysed linkages, missing linkers and nodes, edges and stacking
+  faults in covalent organic frameworks with chemically correct terminal groups for imine,
+  beta-ketoenamine, boronate ester and triazine linkages. It reduces defects by symmetry,
+  balances them as chemical reactions, computes formation energies with machine-learned
+  potentials and DFT job bundles, simulates PXRD and pore metrics, and hands the new
+  metal-binding pockets to catalytic-site modelling.
+version: 0.1.0.dev0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/zakir2022/frameflaw"
+keywords:
+  - covalent organic frameworks
+  - defects
+  - hydrolysis
+  - single-atom catalysis
+  - density functional theory
+  - machine-learned interatomic potentials
+authors:
+  - family-names: Ullah
+    given-names: Zakir
+    orcid: "https://orcid.org/0000-0001-8647-1986"
+    affiliation: "Department of Materials Science and Engineering, Chungnam National University"
+    email: azazay1@gmail.com

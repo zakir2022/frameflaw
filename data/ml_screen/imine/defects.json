@@ -1,0 +1,86 @@
+[
+  {
+    "label": "hydrolysis-01",
+    "kind": "hydrolysis",
+    "linkage": "imine",
+    "multiplicity": 12,
+    "natoms": 135,
+    "formula": "C72H50N12O",
+    "bonds_broken": 1,
+    "released": [],
+    "added_atoms": 3,
+    "center": [
+      2.686,
+      11.0686,
+      0.0171
+    ]
+  },
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "imine",
+    "multiplicity": 6,
+    "natoms": 122,
+    "formula": "C66H44N10O2",
+    "bonds_broken": 2,
+    "released": [
+      "C6H8N2"
+    ],
+    "added_atoms": 2,
+    "center": [
+      5.6073,
+      9.6884,
+      0.0171
+    ]
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "imine",
+    "multiplicity": 4,
+    "natoms": 123,
+    "formula": "C63H48N12",
+    "bonds_broken": 3,
+    "released": [
+      "C9H6O3"
+    ],
+    "added_atoms": 6,
+    "center": [
+      0.0117,
+      12.9183,
+      0.0171
+    ]
+  },
+  {
+    "label": "stacking_fault-AB-01",
+    "kind": "stacking_fault",
+    "linkage": "imine",
+    "multiplicity": 2,
+    "natoms": 132,
+    "formula": "C72H48N12",
+    "bonds_broken": 0,
+    "released": [],
+    "added_atoms": 0,
+    "center": [
+      1.029,
+      12.9185,
+      3.6182
+    ]
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "imine",
+    "multiplicity": 2,
+    "natoms": 132,
+    "formula": "C72H48N12",
+    "bonds_broken": 0,
+    "released": [],
+    "added_atoms": 0,
+    "center": [
+      1.029,
+      12.9185,
+      3.6182
+    ]
+  }
+]

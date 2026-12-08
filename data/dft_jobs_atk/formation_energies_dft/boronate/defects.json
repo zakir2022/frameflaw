@@ -1,0 +1,74 @@
+[
+  {
+    "label": "hydrolysis-01",
+    "kind": "hydrolysis",
+    "linkage": "boronate",
+    "multiplicity": 12,
+    "natoms": 126,
+    "formula": "C60H28B12O26",
+    "bonds_broken": 2,
+    "released": [],
+    "added_atoms": 6,
+    "center": [
+      2.9897,
+      10.5891,
+      -0.004
+    ],
+    "reaction": "pristine + 2 H2O -> defect"
+  },
+  {
+    "label": "missing_linker-n-01",
+    "kind": "missing_linker",
+    "linkage": "boronate",
+    "multiplicity": 6,
+    "natoms": 116,
+    "formula": "C54H26B12O24",
+    "bonds_broken": 4,
+    "released": [
+      "C6H6O4"
+    ],
+    "added_atoms": 8,
+    "center": [
+      5.3369,
+      9.2343,
+      -0.004
+    ],
+    "reaction": "pristine + 4 H2O -> defect + C6H6O4"
+  },
+  {
+    "label": "missing_node-e-01",
+    "kind": "missing_node",
+    "linkage": "boronate",
+    "multiplicity": 4,
+    "natoms": 114,
+    "formula": "C54H27B9O24",
+    "bonds_broken": 6,
+    "released": [
+      "C6H9B3O6"
+    ],
+    "added_atoms": 6,
+    "center": [
+      0.0121,
+      12.3078,
+      -0.0039
+    ],
+    "reaction": "pristine + 6 H2O -> defect + C6H9B3O6"
+  },
+  {
+    "label": "stacking_fault-slip_ab-01",
+    "kind": "stacking_fault",
+    "linkage": "boronate",
+    "multiplicity": 2,
+    "natoms": 120,
+    "formula": "C60H24B12O24",
+    "bonds_broken": 0,
+    "released": [],
+    "added_atoms": 0,
+    "center": [
+      1.077,
+      12.3079,
+      -0.0039
+    ],
+    "reaction": "pristine -> defect"
+  }
+]

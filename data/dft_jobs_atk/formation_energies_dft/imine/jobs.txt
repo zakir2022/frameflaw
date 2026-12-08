@@ -1,0 +1,8 @@
+pristine	atk
+defect_hydrolysis-01	atk
+defect_missing_linker-n-01	atk
+defect_missing_node-e-01	atk
+defect_stacking_fault-slip_ab-01	atk
+mol_H2O	atk
+mol_C6H8N2	atk
+mol_C9H6O3	atk

@@ -1,0 +1,46 @@
+{
+  "created": "2026-12-04T03:18:01+00:00",
+  "tool": null,
+  "software": {
+    "reticore": "0.3.1",
+    "ase": "3.30.0",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "parameters": {
+    "code": "atk",
+    "name": "mol_H2O",
+    "writer_kwargs": {
+      "incar": {
+        "ISPIN": 1,
+        "NSW": 400,
+        "EDIFFG": -0.03,
+        "LCHARG": ".FALSE."
+      },
+      "input_data": {
+        "system": {
+          "nspin": 1
+        }
+      },
+      "spin": false,
+      "kpts": [
+        1,
+        1,
+        1
+      ]
+    },
+    "metadata": {
+      "role": "molecule",
+      "formula": "H2O",
+      "cof": "boronate",
+      "start": "MACE-MP-0 medium + D3 relaxed"
+    }
+  },
+  "structure": {
+    "formula": "H2O",
+    "natoms": 3,
+    "source": null,
+    "sha256": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "created": "2026-12-04T03:18:01+00:00",
+  "tool": null,
+  "software": {
+    "reticore": "0.3.1",
+    "ase": "3.30.0",
+    "numpy": "2.5.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "parameters": {
+    "code": "atk",
+    "name": "defect_missing_linker-n-01",
+    "writer_kwargs": {
+      "incar": {
+        "ISPIN": 1,
+        "NSW": 400,
+        "EDIFFG": -0.03,
+        "LCHARG": ".FALSE."
+      },
+      "input_data": {
+        "system": {
+          "nspin": 1
+        }
+      },
+      "spin": false
+    },
+    "metadata": {
+      "role": "defect",
+      "label": "missing_linker-n-01",
+      "kind": "missing_linker",
+      "linkage": "triazine",
+      "multiplicity": 6,
+      "bonds_broken": 2,
+      "references": {
+        "HCN": 2
+      },
+      "released": [
+        "C8H4N2"
+      ],
+      "reaction": "pristine + 2 HCN -> defect + C8H4N2",
+      "cof": "triazine",
+      "start": "MACE-MP-0 medium + D3 relaxed"
+    }
+  },
+  "structure": {
+    "formula": "C42H22N12",
+    "natoms": 76,
+    "source": null,
+    "sha256": null
+  }
+}

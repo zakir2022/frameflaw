@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+docs/_build/
+frameflaw_out/
+runs/
+.ipynb_checkpoints/
+docs/tutorials/tutorial*/
+# DFT runs: never commit licensed pseudopotentials or bulky restart files
+POTCAR
+WAVECAR
+CHGCAR
+CHG
+WFULL
+TMPCAR
+*.wfc*
+*.save/
+
+# QuantumATK outputs (atk_result.json and atk.log stay)
+atk.hdf5
+atk_trajectory.hdf5
