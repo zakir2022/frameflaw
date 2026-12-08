@@ -1,6 +1,6 @@
 """Ready-to-run DFT job bundles and collection of their results.
 
-Two kinds of bundle are written with ``reticore.jobs`` (``pip install frameflaw[dft]``):
+Two kinds of bundle are written with ``reticore.jobs``:
 
 * :func:`defect_bundle`: pristine cell, every defect cell, every released
   monomer and every reference molecule (H2O, HCN) needed for the formation
@@ -13,8 +13,7 @@ Two kinds of bundle are written with ``reticore.jobs`` (``pip install frameflaw[
 The bundle directory has ``submit.sh`` (SLURM/PBS array or local loop),
 ``run_one.sh``, ``manifest.json`` and one sub-directory per job. POTCARs or
 pseudopotentials are not included; see the manual for the expected layout.
-``code="atk"`` writes QuantumATK scripts (``atk.py``; LCAO PBE+U-D3, needs
-reticore>=0.3) and needs no pseudopotential files.
+``code="atk"`` writes QuantumATK scripts (``atk.py``; LCAO PBE+U-D3, and needs no pseudopotential files.
 """
 
 from __future__ import annotations

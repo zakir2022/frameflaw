@@ -6,12 +6,18 @@ All notable changes to FrameFlaw are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-08
+
+First public release.
+
 ### Added
 - Code of conduct, support section and issue templates for the public repository.
 - `committee_formation_energies` and `frameflaw energies --committee`: formation energies from
   several ML potentials with their spread; defects above `--std-threshold` are flagged for DFT.
 
 ### Changed
+- Depends on reticore 0.4.0 from PyPI as a core dependency; the `dft` extra is no longer needed.
+- QuantumATK scripts in `data/dft_jobs_atk` refreshed for reticore 0.4.0.
 - `get_calculator` passes unknown names to the shared `reticore.ml` registry when installed
   (Orb v3, MatterSim, SevenNet, UMA, fine-tuned `mace:<path>` models).
 - Use `reticore.symmetry` (reticore >= 0.2.2) when available; the bundled module stays as fallback.

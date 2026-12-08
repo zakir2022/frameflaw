@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "frameflaw"
-version = "0.1.0.dev0"
+dynamic = ["version"]
 description = "Chemically valid defects and edge sites in covalent organic frameworks, screened as catalytic sites"
 readme = "README.md"
 license = "MIT"
@@ -12,6 +12,8 @@ requires-python = ">=3.11"
 authors = [{ name = "Zakir Ullah", email = "azazay1@gmail.com" }]
 keywords = ["COF", "defects", "missing linker", "hydrolysis", "single-atom catalysis", "DFT", "ASE"]
 classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -21,6 +23,7 @@ classifiers = [
   "Intended Audience :: Science/Research",
 ]
 dependencies = [
+  "reticore[symmetry]>=0.4.0",
   "ase>=3.23",
   "numpy>=1.24",
   "scipy>=1.10",
@@ -28,7 +31,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dft = ["reticore[symmetry] @ git+https://github.com/zakir2022/reticore"]
+dft = []  # kept for old install commands; reticore is now a core dependency
 plot = ["matplotlib>=3.7"]
 mace = ["mace-torch", "torch-dftd"]
 docs = ["sphinx>=7", "myst-nb>=1.0", "furo", "sphinx-copybutton", "matplotlib>=3.7", "jupytext"]
@@ -40,11 +43,17 @@ frameflaw = "frameflaw.cli:main"
 [project.urls]
 Homepage = "https://github.com/zakir2022/frameflaw"
 Documentation = "https://frameflaw.readthedocs.io"
+Source = "https://github.com/zakir2022/frameflaw"
 Issues = "https://github.com/zakir2022/frameflaw/issues"
 Changelog = "https://github.com/zakir2022/frameflaw/blob/main/CHANGELOG.md"
 
-[tool.hatch.metadata]
-allow-direct-references = true
+[tool.hatch.version]
+path = "src/frameflaw/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+# Keep the source package small: the DFT inputs, ML-screen data, docs and notebooks
+# stay in the repository (and the Zenodo archive), not on PyPI.
+include = ["/src/frameflaw", "/tests", "/README.md", "/LICENSE", "/CHANGELOG.md", "/CITATION.cff", "/pyproject.toml"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/frameflaw"]

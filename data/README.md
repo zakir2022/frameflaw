@@ -29,8 +29,8 @@ dft_jobs_atk/                      the same 58 jobs as QuantumATK scripts (atk.p
 | After the DFT runs | `frameflaw collect data/dft_jobs/...` then `python examples/plot_showcase.py data/dft_jobs/showcase_co_sites` |
 
 Software for the committed files: FrameFlaw 0.1.0.dev0, reticore 0.1.1/0.2.x,
-ASE 3.30, MACE-MP-0 medium (2023-12-03) with D3(BJ) through torch-dftd. Every job
-directory also has a `provenance.json`.
+ASE 3.30, MACE-MP-0 medium (2023-12-03) with D3(BJ) through torch-dftd; the QuantumATK
+scripts were refreshed with reticore 0.4.0. Every job directory also has a `provenance.json`.
 
 ## Each DFT job directory
 

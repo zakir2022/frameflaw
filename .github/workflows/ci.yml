@@ -17,7 +17,5 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: pip install -e ".[dev]"
-      # reticore-dependent tests are skipped when reticore cannot be installed
-      - run: pip install "reticore @ git+https://github.com/zakir2022/reticore" || echo "reticore not available"
-      - run: ruff check src tests examples
+      - run: ruff check src tests examples scripts
       - run: pytest -q --doctest-modules src tests

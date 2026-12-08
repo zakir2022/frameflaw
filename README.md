@@ -8,7 +8,8 @@
   <a href="https://github.com/zakir2022/frameflaw/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/zakir2022/frameflaw/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
-  <img alt="Status" src="https://img.shields.io/badge/status-early%20development-orange">
+  <a href="https://pypi.org/project/frameflaw/"><img alt="PyPI" src="https://img.shields.io/pypi/v/frameflaw"></a>
+  <img alt="Status" src="https://img.shields.io/badge/status-alpha-orange">
   <img alt="Built on ASE" src="https://img.shields.io/badge/built%20on-ASE-1f6feb">
 </p>
 
@@ -38,7 +39,8 @@ pristine COF ─► linkages + building blocks ─► defects ─► formation e
 ```
 
 > [!NOTE]
-> FrameFlaw is in early development (v0.1.0.dev0) and its API may change.
+> FrameFlaw 0.1.0 is an early (alpha) release; interfaces may still change. Structure handling,
+> job bundles and site models come from the shared core library **reticore**.
 
 ## Features
 
@@ -57,11 +59,9 @@ pristine COF ─► linkages + building blocks ─► defects ─► formation e
 ## Installation
 
 ```bash
-git clone https://github.com/zakir2022/frameflaw.git
-cd frameflaw
-pip install -e .            # core: ASE, NumPy, SciPy, spglib
-pip install -e ".[mace]"    # + MACE-MP ML potential
-pip install -e ".[dft]"     # + reticore: DFT bundles, metalation, intermediates
+pip install frameflaw             # also installs reticore: DFT bundles, metalation, intermediates
+pip install "frameflaw[mace]"     # + MACE-MP ML potential
+pip install "frameflaw[plot]"     # + matplotlib for the figures
 ```
 
 ## Quick start

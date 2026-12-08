@@ -11,7 +11,7 @@ Typical use::
         print(d.label, d.multiplicity, d.atoms.get_chemical_formula())
 """
 
-__version__ = "0.1.0.dev0"
+__version__ = "0.1.0"
 
 from .analysis import pattern_similarity, pore_metrics, powder_pattern
 from .build import model_cof, supercell

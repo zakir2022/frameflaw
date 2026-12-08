@@ -17,13 +17,13 @@ Please open an [issue](https://github.com/zakir2022/frameflaw/issues) and includ
 ```bash
 git clone https://github.com/zakir2022/frameflaw.git
 cd frameflaw
-pip install -e ".[dev]"
+pip install -e ".[dev]"         # also installs reticore from PyPI
 ```
 
 ## Before opening a pull request
 
 ```bash
-ruff check src tests
+ruff check src tests examples scripts
 pytest -q --doctest-modules src tests
 ```
 

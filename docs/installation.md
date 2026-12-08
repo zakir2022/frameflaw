@@ -1,17 +1,23 @@
 # Installation
 
 FrameFlaw needs **Python 3.11 or newer**. The core (defect generation, symmetry,
-formation-energy bookkeeping, PXRD and pores) depends only on ASE, NumPy, SciPy and
-spglib.
+formation-energy bookkeeping, PXRD and pores) depends on ASE, NumPy, SciPy, spglib and
+the shared core library reticore (DFT inputs, job bundles, metalation, intermediates),
+all installed from PyPI.
 
 ## pip
 
 ```bash
+pip install frameflaw             # core, including reticore>=0.4.0
+pip install "frameflaw[mace]"     # + MACE-MP machine-learned potential (CPU or GPU)
+pip install "frameflaw[plot]"     # + matplotlib for the figures
+```
+
+From a clone of the repository (for the data, examples and this manual):
+
+```bash
 git clone https://github.com/zakir2022/frameflaw.git
 cd frameflaw
-pip install -e .                  # core
-pip install -e ".[mace]"          # + MACE-MP machine-learned potential (CPU or GPU)
-pip install -e ".[dft]"           # + reticore: DFT inputs, job bundles, metalation, intermediates
 pip install -e ".[plot,docs,dev]" # plotting, this manual, tests
 ```
 
@@ -22,7 +28,7 @@ MACE dispersion corrections need `torch-dftd` (`pip install torch-dftd`).
 ```bash
 conda create -n frameflaw -c conda-forge python=3.12 ase numpy scipy spglib matplotlib
 conda activate frameflaw
-pip install -e ".[mace,dft]"
+pip install "frameflaw[mace]"
 ```
 
 ## Check the install

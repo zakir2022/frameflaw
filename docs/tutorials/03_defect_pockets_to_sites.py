@@ -7,7 +7,7 @@
 # binders. This tutorial finds such pockets, puts Co(II) in them, adds the epoxide and CO₂
 # intermediates of CO₂ cycloaddition with every spin state, and writes DFT inputs.
 #
-# Needs `pip install "frameflaw[dft]"` (reticore). Runs in seconds; the optional ML
+# Uses reticore, which is installed with FrameFlaw. Runs in seconds; the optional ML
 # relaxation at the end takes a few minutes.
 
 # %%

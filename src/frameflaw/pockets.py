@@ -5,7 +5,7 @@ amine and aldehyde pairs, catechols, enol/keto (acac-like) pairs, exposed
 imine or triazine N. :func:`find_defect_pockets` finds positions where a
 metal can bind two or three of them, and :func:`build_site_models` metalates
 those pockets and adds reaction intermediates with every plausible spin state,
-using the shared ``reticore`` site tools (``pip install frameflaw[dft]``).
+using the shared ``reticore`` site tools.
 
 Deprotonation rule when a metal binds: O-H donors (phenol, enol, catechol,
 B-OH) lose their proton and become anionic; N-H donors (amines) stay neutral.

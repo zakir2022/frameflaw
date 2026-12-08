@@ -1,7 +1,7 @@
 # Running DFT on a cluster
 
 FrameFlaw writes **job bundles** through the shared `reticore.jobs` module
-(`pip install frameflaw[dft]`). A bundle is a self-contained folder:
+(installed with FrameFlaw). A bundle is a self-contained folder:
 
 ```text
 bundle/

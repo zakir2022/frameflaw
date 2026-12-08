@@ -9,8 +9,8 @@ abstract: >-
   balances them as chemical reactions, computes formation energies with machine-learned
   potentials and DFT job bundles, simulates PXRD and pore metrics, and hands the new
   metal-binding pockets to catalytic-site modelling.
-version: 0.1.0.dev0
-date-released: "2026-12-03"
+version: 0.1.0
+date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/zakir2022/frameflaw"
 keywords:
