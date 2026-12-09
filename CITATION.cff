@@ -11,6 +11,7 @@ abstract: >-
   metal-binding pockets to catalytic-site modelling.
 version: 0.1.0
 date-released: "2026-12-08"
+doi: 10.5281/zenodo.24993920
 license: MIT
 repository-code: "https://github.com/zakir2022/frameflaw"
 keywords:

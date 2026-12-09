@@ -8,6 +8,7 @@
   <a href="https://github.com/zakir2022/frameflaw/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/zakir2022/frameflaw/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://doi.org/10.5281/zenodo.24993920"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24993920.svg"></a>
   <a href="https://pypi.org/project/frameflaw/"><img alt="PyPI" src="https://img.shields.io/pypi/v/frameflaw"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-alpha-orange">
   <img alt="Built on ASE" src="https://img.shields.io/badge/built%20on-ASE-1f6feb">
@@ -122,8 +123,25 @@ Co sites), with DFT outputs to follow. POTCARs are not redistributed.
 
 ## Citation
 
-A software paper is in preparation. Until then, please cite the software using
-[CITATION.cff](CITATION.cff).
+If you use FrameFlaw in your work, please cite:
+
+Zakir Ullah. *FrameFlaw: chemically valid defects and edge sites in covalent organic
+frameworks* (v0.1.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24993920
+
+```bibtex
+@software{ullah_frameflaw_2026,
+  author    = {Ullah, Zakir},
+  title     = {FrameFlaw: chemically valid defects and edge sites in covalent organic frameworks},
+  version   = {0.1.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24993920},
+  url       = {https://doi.org/10.5281/zenodo.24993920}
+}
+```
+
+The same details are in [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button).
+A software paper is in preparation.
 
 ## Contributing and support
 

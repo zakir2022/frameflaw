@@ -6,6 +6,9 @@ All notable changes to FrameFlaw are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- Zenodo DOI (10.5281/zenodo.24993920): badge and citation in the README, `doi` in CITATION.cff.
+
 ## [0.1.0] - 2026-12-08
 
 First public release.
